@@ -1,0 +1,18 @@
+{
+  "name": "ui-capture",
+  "displayName": "UI Capture",
+  "version": "1.0.0",
+  "description": "Record automated UI product demos (like Codex @Capture / Screen Studio) for desktop and web apps with smooth Bezier cursor motion, dynamic camera zooms, frosted caption pills, and instant 1080p MP4 + README GIF export.",
+  "author": {
+    "name": "MRCSIBR",
+    "url": "https://github.com/MRCSIBR"
+  },
+  "homepage": "https://github.com/MRCSIBR/antigravity-ui-capture",
+  "repository": "https://github.com/MRCSIBR/antigravity-ui-capture",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Record a @Capture-style UI demo of this app and export a 1080p MP4 and README GIF",
+    "Capture a 15-second walkthrough of the new feature with dynamic zooms and Spanish captions",
+    "Create an automated PR demo video showing the updated layout and dialog flow"
+  ]
+}

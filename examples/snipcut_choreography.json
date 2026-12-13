@@ -1,0 +1,69 @@
+{
+  "fps": 30,
+  "launch": {
+    "executable": "C:\\path\\to\\your-app.exe",
+    "args": [],
+    "x": 340,
+    "y": 140,
+    "w": 1240,
+    "h": 780,
+    "crop_inset": [24, 22, 24, 24],
+    "settle_seconds": 1.2,
+    "cursor_start": [480, 310],
+    "env": {
+      "LANG": "es_ES.UTF-8",
+      "LANGUAGE": "es",
+      "ADW_DEBUG_COLOR_SCHEME": "prefer-dark"
+    },
+    "pre_steps": []
+  },
+  "steps": [
+    { "action": "sleep", "seconds": 0.7 },
+    { "action": "mark", "name": "play_click" },
+    { "action": "click", "x": 396, "y": 489, "move_dur": 0.55 },
+    { "action": "sleep", "seconds": 2.2 },
+    { "action": "click", "x": 396, "y": 489, "move_dur": 0.1 },
+    { "action": "sleep", "seconds": 0.25 },
+
+    { "action": "mark", "name": "cut_start_05" },
+    { "action": "drag", "x1": 60, "y1": 642, "x2": 160, "y2": 642, "move_dur": 0.65, "drag_dur": 1.05 },
+    { "action": "sleep", "seconds": 0.65 },
+
+    { "action": "mark", "name": "cut_end_15" },
+    { "action": "drag", "x1": 1178, "y1": 642, "x2": 360, "y2": 642, "move_dur": 0.75, "drag_dur": 1.4 },
+    { "action": "sleep", "seconds": 0.65 },
+
+    { "action": "mark", "name": "preview_trimmed" },
+    { "action": "click", "x": 396, "y": 489, "move_dur": 0.55 },
+    { "action": "sleep", "seconds": 2.0 },
+
+    { "action": "mark", "name": "export_click" },
+    { "action": "click", "x": 1010, "y": 48, "move_dur": 0.65 },
+    { "action": "sleep", "seconds": 2.8 }
+  ],
+  "camera": [
+    { "event": "start", "offset": 0.0, "zoom": 1.0, "fx": 0.5, "fy": 0.5 },
+    { "event": "cut_start_05", "offset": -0.3, "zoom": 1.0, "fx": 0.5, "fy": 0.5 },
+    { "event": "cut_start_05", "offset": 0.5, "zoom": 1.35, "fx": 0.22, "fy": 0.8 },
+    { "event": "cut_end_15", "offset": -0.2, "zoom": 1.35, "fx": 0.26, "fy": 0.8 },
+    { "event": "cut_end_15", "offset": 0.6, "zoom": 1.28, "fx": 0.72, "fy": 0.8 },
+    { "event": "cut_end_15", "offset": 2.2, "zoom": 1.34, "fx": 0.34, "fy": 0.8 },
+    { "event": "preview_trimmed", "offset": 0.5, "zoom": 1.22, "fx": 0.44, "fy": 0.56 },
+    { "event": "export_click", "offset": -0.1, "zoom": 1.2, "fx": 0.72, "fy": 0.3 },
+    { "event": "export_click", "offset": 0.8, "zoom": 1.04, "fx": 0.5, "fy": 0.5 }
+  ],
+  "captions": [
+    { "start_event": "start", "start_offset": 0.3, "end_event": "cut_start_05", "end_offset": -0.15, "text": "Vista previa fluida · GTK 4 y Libadwaita" },
+    { "start_event": "cut_start_05", "start_offset": 0.0, "end_event": "cut_end_15", "end_offset": -0.15, "text": "Principio de corte en 00:05" },
+    { "start_event": "cut_end_15", "start_offset": 0.0, "end_event": "preview_trimmed", "end_offset": -0.15, "text": "Final de corte en 00:15 (tramo de 10 s)" },
+    { "start_event": "preview_trimmed", "start_offset": 0.0, "end_event": "export_click", "end_offset": -0.15, "text": "Vista previa en bucle del segmento seleccionado" },
+    { "start_event": "export_click", "start_offset": 0.0, "end_event": "end", "end_offset": 1.0, "text": "Exportación sin pérdida o exacta al fotograma" }
+  ],
+  "render": {
+    "theme": "dark",
+    "accent": "crimson",
+    "corner_radius": 18,
+    "gif_width": 800,
+    "gif_fps": 15
+  }
+}

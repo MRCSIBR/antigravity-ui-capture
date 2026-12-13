@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141b2d"/>
+      <stop offset="100%" stop-color="#0b0f17"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d6d"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square badge with ~10% margin -->
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+  <!-- Viewfinder corners -->
+  <path d="M32 44 V34 Q32 32 34 32 H44" fill="none" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M96 44 V34 Q96 32 94 32 H84" fill="none" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 84 V94 Q32 96 34 96 H44" fill="none" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M96 84 V94 Q96 96 94 96 H84" fill="none" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+  <!-- Studio lens ring + play triangle -->
+  <circle cx="64" cy="64" r="21" fill="none" stroke="url(#lens)" stroke-width="4"/>
+  <polygon points="58,54 58,74 75,64" fill="#f8fafc"/>
+  <!-- Live REC dot -->
+  <circle cx="88" cy="40" r="6" fill="url(#accent)"/>
+</svg>

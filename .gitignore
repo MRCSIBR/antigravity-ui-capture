@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+capture_out/
+raw_capture.mp4
+events.json
+probe.png
+.DS_Store
+Thumbs.db
