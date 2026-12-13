@@ -116,7 +116,7 @@ python skills/ui-capture/scripts/studio_render.py \
 
 ## Support the Project
 
-If **UI Capture** saves you time recording product demos, PR walkthroughs, or release clips, you can support its development on Ko-fi ($5, $10, $20, $50, $100, or any amount):
+If **UI Capture** saves you time recording product demos, PR walkthroughs, or release clips, you can support its development on Ko-fi:
 
 [![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/marcos_dev)
 
