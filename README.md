@@ -4,6 +4,10 @@ Automated, studio-grade UI demo recording for **Google Antigravity** (inspired b
 
 Turn any desktop app (**GTK 4 / Libadwaita, Electron, Flutter, Qt, Win32**) or web app into a polished **1080p MP4** and **README GIF** directly from chat — no manual screen recording or video editing required.
 
+![UI Capture Demo — Snipcut GTK 4](assets/demo.gif)
+
+*Recorded 100% automatically on Windows from [Snipcut](https://github.com/MRCSIBR/Snipcut) (Vala + GTK 4 + Libadwaita) — [Download / Watch full 1080p MP4](assets/demo.mp4)*
+
 ---
 
 ## Features
